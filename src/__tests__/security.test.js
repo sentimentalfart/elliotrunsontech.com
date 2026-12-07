@@ -93,7 +93,8 @@ describe('Zero-Disclosure Content & URL Guardrails', () => {
       expect(parsed.port).toBe('');
       expect(
         parsed.hostname === 'elliotrunsontech.com' ||
-          parsed.hostname.endsWith('.elliotrunsontech.com')
+          parsed.hostname.endsWith('.elliotrunsontech.com') ||
+          parsed.hostname === 'sentimentalfart.github.io'
       ).toBe(true);
     }
   });

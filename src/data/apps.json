@@ -24,6 +24,25 @@
         "Mobile-First Responsive Dark Interface"
       ],
       "tags": ["Real-Time Chat", "Multiplayer Arcade", "Web App"]
+    },
+    {
+      "id": "milomath",
+      "name": "MiloMath",
+      "tagline": "Adaptive K–College Math Studio",
+      "category": "EDUCATION & INTERACTIVE MATH",
+      "status": "LIVE",
+      "url": "https://sentimentalfart.github.io/milomath/",
+      "domainLabel": "sentimentalfart.github.io/milomath",
+      "logo": "./milomath-logo.png",
+      "accentColor": "#3b82f6",
+      "secondaryAccent": "#10b981",
+      "description": "Master math from Kindergarten through Pure Analysis with interactive step-by-step examples, no-calculator drills, built-in scratchpads, and instant cross-device progress restore codes.",
+      "highlights": [
+        "17 Adaptive Courses From Kindergarten to Analysis",
+        "Watch-First Examples & Built-In Drawing Scratchpad",
+        "Cookie Auto-Save & Cross-Device Restore Codes"
+      ],
+      "tags": ["Interactive Math", "Adaptive Practice", "Web App"]
     }
   ],
   "comingSoonApps": [
